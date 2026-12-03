@@ -62,7 +62,7 @@ I am currently a second-year Joint Master's student at the Southern University o
     
 <div align="center">
   <!-- wholestructure.png -->
-  <img src="/images/a.png" width="80%" style="margin-top: 10px; margin-bottom: 10px;">
+  <img src="/images/wholestructure.png" width="80%" style="margin-top: 10px; margin-bottom: 10px;">
   <p style="font-size: 0.9em; color: gray;"><em>Figure 1: The fingertip iontronic film and wrist six-axis force sensor.</em></p>
 </div>
 
